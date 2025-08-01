@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Evaluation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Evaluation</h1>
+        <p>Provide your feedback anonymously</p>
+    </header>
+
+    <!-- Rating System -->
+    <section class="rating-section">
+        <h2>Rate the Student</h2>
+        <div class="stars">
+            <span data-value="1">&#9733;</span>
+            <span data-value="2">&#9733;</span>
+            <span data-value="3">&#9733;</span>
+            <span data-value="4">&#9733;</span>
+            <span data-value="5">&#9733;</span>
+        </div>
+    </section>
+
+    <!-- Feedback Form -->
+    <section class="feedback-section">
+        <h2>Leave Anonymous Feedback</h2>
+        <textarea id="feedback" placeholder="Write your feedback here..."></textarea>
+        <button id="submitBtn">Submit</button>
+    </section>
+
+    <!-- Display Feedback -->
+    <section class="feedback-list">
+        <h2>Previous Feedback</h2>
+        <ul id="feedbackContainer"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
